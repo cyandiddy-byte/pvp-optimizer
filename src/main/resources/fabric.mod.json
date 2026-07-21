@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "pvpoptimizer",
+	"version": "${version}",
+	"name": "PvP Optimizer",
+	"description": "Custom FPS optimizations + PvP quality-of-life features: combat HUD, death coordinates, hurt-flash reduction, shift+scroll hotbar swap, entity culling, particle throttling, and a config menu (Right Shift) to toggle everything.",
+	"authors": [
+		"You"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/pvpoptimizer/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.pvpoptimizer.PvpOptimizerClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "pvpoptimizer.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
